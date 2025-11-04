@@ -1,0 +1,3 @@
+model/Venda.class
+serializer/VendaSerializer.class
+service/GeradorVendas.class
